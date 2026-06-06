@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Botão Compartilhar</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#e6e6e6;
+    }
+
+    .share{
+      position:relative;
+      width:70px;
+      height:70px;
+    }
+
+    /* Checkbox escondido */
+    #toggle{
+      display:none;
+    }
+
+    /* Botão principal */
+    .share-btn{
+      position:absolute;
+      width:70px;
+      height:70px;
+      border-radius:50%;
+      background:#fff;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      cursor:pointer;
+      z-index:10;
+
+      box-shadow:
+      8px 8px 15px rgba(0,0,0,0.15),
+      -8px -8px 15px rgba(255,255,255,0.8);
+
+      transition:0.5s;
+    }
+
+    .share-btn i{
+      font-size:28px;
+      color:#444;
+      transition:0.5s;
+    }
+
+    /* Ícones */
+    .icons a{
+      position:absolute;
+
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      background:#fff;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      text-decoration:none;
+      font-size:25px;
+
+      left:5px;
+      top:5px;
+
+      transition:0.5s;
+
+      box-shadow:
+      6px 6px 12px rgba(0,0,0,0.12),
+      -6px -6px 12px rgba(255,255,255,0.8);
+    }
+
+    /* Cores */
+    .facebook{
+      color:#1877f2;
+    }
+
+    .twitter{
+      color:#1da1f2;
+    }
+
+    .instagram{
+      color:#e1306c;
+    }
+
+    .github{
+      color:#111;
+    }
+
+    .youtube{
+      color:#ff0000;
+    }
+
+    /* ANIMAÇÃO */
+
+    #toggle:checked ~ .icons a:nth-child(1){
+      transform:translateX(90px);
+    }
+
+    #toggle:checked ~ .icons a:nth-child(2){
+      transform:translateX(170px);
+    }
+
+    #toggle:checked ~ .icons a:nth-child(3){
+      transform:translateX(250px);
+    }
+
+    #toggle:checked ~ .icons a:nth-child(4){
+      transform:translateX(330px);
+    }
+
+    #toggle:checked ~ .icons a:nth-child(5){
+      transform:translateX(410px);
+    }
+
+    /* Rotação botão */
+    #toggle:checked + .share-btn i{
+      transform:rotate(45deg);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="share">
+
+    <input type="checkbox" id="toggle">
+
+    <label for="toggle" class="share-btn">
+      <i class="fas fa-plus"></i>
+    </label>
+
+    <div class="icons">
+
+      <a href="#" class="facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+
+      <a href="#" class="twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+
+      <a href="#" class="instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="#" class="github">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <a href="#" class="youtube">
+        <i class="fab fa-youtube"></i>
+      </a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
