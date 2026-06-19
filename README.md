@@ -1,6 +1,6 @@
 # 🔗 Botão Compartilhar
 
-Um botão de compartilhamento animado que, ao ser clicado, expande e revela ícones de redes sociais com animação suave — desenvolvido com HTML, CSS e JavaScript.
+Um botão de compartilhamento animado que, ao ser clicado, expande e revela ícones de redes sociais com animação suave — desenvolvido com HTML, CSS.
 
 ---
 
